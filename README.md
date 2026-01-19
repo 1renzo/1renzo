@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🔭 I’m currently working on my Electronic Systems Engineering Technology degree
+- 🌱 I’m currently learning embedded real-time software development
+- ⚡ Fun fact: I enjoy creating graphics and visuals with Photoshop and Touch Designer
